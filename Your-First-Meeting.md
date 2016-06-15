@@ -13,8 +13,8 @@ Our goal is to address the homelessness problem in Los Angeles by educating the 
 ### How you can help. 
 
 To start off you will need to have a Github account and to join. 
-The GitHub contains the ongoing project information: 
-https://github.com/dfmcmurray/la-homeless-data  
+Our [GitHub Repo](https://github.com/dfmcmurray/la-homeless-data) contains the ongoing project information: 
+  
 <Point to Github tutorial and how to request membership>
 
 Here is information on how to join a slack channel: https://get.slack.help/hc/en-us/articles/212675257-Joining-a-Slack-team 
