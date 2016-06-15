@@ -24,6 +24,7 @@ Every week we ask our attendees: What questions do you have about homelessness. 
 * Homeless != Hobo / Wino
     * We're all just one pay check away.
        * How far (financially / connections) away from becoming homeless themselves?
+    * Why do we believe in this characterization? Do we benefit from this belief?
 
 ### From our Subject Matter Experts
 
@@ -37,3 +38,10 @@ Every week we ask our attendees: What questions do you have about homelessness. 
 * What is the county doing about homelessness? CEO DHS DMH HACoLA
 * What are the housing and homeless services in my community/service planning area?
 * What should I do when I see someone who is homeless?
+
+
+### Project Ideas
+
+* Submit a tweet - what's your homeless story?
+* Forum for more interaction?
+* Twitter page to promote the project and articles?
