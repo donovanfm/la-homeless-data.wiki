@@ -22,6 +22,8 @@ Every week we ask our attendees: What questions do you have about homelessness. 
 ### Crowd Sourced Misconceptions
 
 * Homeless != Hobo / Wino
+    * We're all just one pay check away.
+       * How far (financially / connections) away from becoming homeless themselves?
 
 ### From our Subject Matter Experts
 
