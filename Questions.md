@@ -19,6 +19,10 @@ Every week we ask our attendees: What questions do you have about homelessness. 
 - Is homelessness treated differently based on who is homeless?
 
 
+### Crowd Sourced Misconceptions
+
+* Homeless != Hobo / Wino
+
 ### From our Subject Matter Experts
 
 * What is the definition of homelessness and chronic homelessness
