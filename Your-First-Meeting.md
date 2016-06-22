@@ -18,6 +18,7 @@ Our [GitHub Repo](https://github.com/dfmcmurray/la-homeless-data) contains the o
 <Point to Github tutorial and how to request membership>
 
 Here is information on how to join a slack channel: https://get.slack.help/hc/en-us/articles/212675257-Joining-a-Slack-team 
-          The specific Slack channel. 
+
+The specific Slack channel. 
            https://hackforla.slack.com/messages/homeless-data-policy/ 
 	
