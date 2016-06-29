@@ -1,6 +1,18 @@
 # Your First Meeting
 
-## Getting Started: 
+### Getting Started
+
+1. Read this document.
+2. Join the [HackForLA Slack Channel](http://hackforla.org/slack)
+ - Info on [how to join a slack channel](https://get.slack.help/hc/en-us/articles/212675257-Joining-a-Slack-team ).
+3. Join our sub-channel [#homeless-data-policy](https://hackforla.slack.com/messages/homeless-data-policy/) to stay up-to-date.
+4. Go to our [Issues Page](https://github.com/dfmcmurray/la-homeless-data/issues) and see if there are any issues you feel comfortable tackling.
+5. Any questions? Check in with the on-site group leader (probably named Donovan)
+
+If you want to contribute, you will need to have a Github account and to join. 
+Our [GitHub Repo](https://github.com/dfmcmurray/la-homeless-data) contains the ongoing project information: 
+  
+<Point to Github tutorial and how to request membership> 
 
 ### What is the group?
 This is the Homelessness Data Analysis & Policy project at Hack for LA. We will gather information about the issues contributing to homelessness and resource providers to direct referrers and volunteers to service providers in order to help the homeless population. This will be a website in Blog format addressing the major questions people have about homelessness through articles based on data analysis with reproducible results. The information will be open source will all data available for further analysis and allow for additional commentary.
@@ -9,16 +21,3 @@ Information about the group and group meeting notes are on [Google Docs](https:/
 
 ### What are we hoping to accomplish?
 Our goal is to address the homelessness problem in Los Angeles by educating the public about homelessness providing text articles, data visualization & infographics. We hope to eventually affect change and influence government policy to help the homeless population and address the underlying causes. 
-
-### Getting Started
-
-1. Read this document.
-2. Join the [HackForLA Slack Channel](http://hackforla.org/slack)
- - Info on [how to join a slack channel](https://get.slack.help/hc/en-us/articles/212675257-Joining-a-Slack-team ).
-3. Join our sub-channel [#homeless-data-policy](https://hackforla.slack.com/messages/homeless-data-policy/) to stay up-to-date.
-4. Go to our [Issues Page](https://github.com/dfmcmurray/la-homeless-data/issues) and see if there are any issues you feel comfortable tackling.
-
-If you want to contribute, you will need to have a Github account and to join. 
-Our [GitHub Repo](https://github.com/dfmcmurray/la-homeless-data) contains the ongoing project information: 
-  
-<Point to Github tutorial and how to request membership>
