@@ -1,5 +1,3 @@
-# Your First Meeting
-
 ### Getting Started
 
 1. Read this document.
