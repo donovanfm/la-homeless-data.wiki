@@ -31,3 +31,18 @@ Well, it's early days yet. But in general, we're hoping to create a series of bl
 4. Post that analysis in the form of a new post.
 
 For the technical bits, read [How To Contribute](https://github.com/dfmcmurray/la-homeless-data/blob/gh-pages/How_To_Contribute.md).
+
+### Meeting Format
+
+For now, we meet Tuesday Nights 6pm - 9pm at L.A. Kretz Innovation Center.
+
+- **6:00pm**: Arrive
+- **6:30pm**: LA Civic Hack Night Orientation
+  - Introductions
+  - Project Pitches
+- **7:00pm**: Project Breakout Time
+  - Direct first-timers to Getting Started Guide
+  - Pick an open issue for the day
+  - Get to work
+- **8:45pm**: Record Next Steps
+- **8:50pm**: Reconvene Larger Group
