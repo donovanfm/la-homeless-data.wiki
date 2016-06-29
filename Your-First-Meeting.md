@@ -23,7 +23,7 @@ Information about the group and group meeting notes are on [Google Docs](https:/
 Our goal is to address the homelessness problem in Los Angeles by educating the public about homelessness providing text articles, data visualization & infographics. We hope to eventually affect change and influence government policy to help the homeless population and address the underlying causes.
 
 ### What does that look like?
-Well, it's early days yet. But in general, we're hoping to create a series of blog posts talking about homeless in LA through the lens of data analysis. For you, that means:
+Well, it's early days yet. But in general, we're hoping to create a series of blog posts talking about homeless in LA through the lens of data analysis. In an ideal work session, that looks like:
 
 1. Pick a [data set](https://github.com/dfmcmurray/la-homeless-data/blob/gh-pages/data.md) on LA's homeless
 2. Analyze that data using the tools of your choice.
