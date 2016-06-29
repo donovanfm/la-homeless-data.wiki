@@ -6,6 +6,7 @@
 2. Join the [HackForLA Slack Channel](http://hackforla.org/slack)
  - Info on [how to join a slack channel](https://get.slack.help/hc/en-us/articles/212675257-Joining-a-Slack-team ).
 3. Join our sub-channel [#homeless-data-policy](https://hackforla.slack.com/messages/homeless-data-policy/) to stay up-to-date.
+4. Add yourself to our gallery of [attendees / group members](https://docs.google.com/document/d/1sVajIuu_7eqCXc3GZQrS2z6XBxUSr8yXOUyE87pm230/edit#heading=h.o091ns4e69gn).
 4. Go to our [Issues Page](https://github.com/dfmcmurray/la-homeless-data/issues) and see if there are any issues you feel comfortable tackling.
 5. Any questions? Check in with the on-site group leader (probably named Donovan)
 
