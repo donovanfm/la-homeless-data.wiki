@@ -1,13 +1,14 @@
 ### Getting Started
 
 1. Read this document.
-2. Join the [HackForLA Slack Channel](http://hackforla.org/slack)
+1. Read some posts on the [LA Homeless Data Blog](http://dfmcmurray.github.io/la-homeless-data/) to get a sense of the project and what we're doing.
+1. Join the [HackForLA Slack Channel](http://hackforla.org/slack)
  - Info on [how to join a slack channel](https://get.slack.help/hc/en-us/articles/212675257-Joining-a-Slack-team ).
-3. Join our sub-channel [#homeless-data-policy](https://hackforla.slack.com/messages/homeless-data-policy/) to stay up-to-date.
-4. Add yourself to our gallery of [attendees / group members](https://docs.google.com/document/d/1sVajIuu_7eqCXc3GZQrS2z6XBxUSr8yXOUyE87pm230/edit#heading=h.o091ns4e69gn).
-4. Go to our [Issues Page](https://github.com/dfmcmurray/la-homeless-data/issues) and see if there are any issues you feel comfortable tackling.
-5. Read [How to Contribute](https://github.com/dfmcmurray/la-homeless-data/blob/gh-pages/How_To_Contribute.md), start working, and submit your results!
-5. Any questions? Check in with the on-site group leader (probably named Donovan)
+1. Join our sub-channel [#homeless-data-policy](https://hackforla.slack.com/messages/homeless-data-policy/) to stay up-to-date.
+1. Add yourself to our gallery of [attendees / group members](https://docs.google.com/document/d/1sVajIuu_7eqCXc3GZQrS2z6XBxUSr8yXOUyE87pm230/edit#heading=h.o091ns4e69gn).
+1. Go to our [Issues Page](https://github.com/dfmcmurray/la-homeless-data/issues) and see if there are any issues you feel comfortable tackling.
+1. Read [How to Contribute](https://github.com/dfmcmurray/la-homeless-data/blob/gh-pages/How_To_Contribute.md), start working, and submit your results!
+1. Any questions? Check in with the on-site group leader (probably named Donovan)
 
 If you want to contribute, you will need to have a Github account and to join. 
 Our [GitHub Repo](https://github.com/dfmcmurray/la-homeless-data) contains the ongoing project information: 
