@@ -21,4 +21,7 @@ Here is information on how to join a slack channel: https://get.slack.help/hc/en
 
 The specific Slack channel. 
            https://hackforla.slack.com/messages/homeless-data-policy/ 
-	
+
+### What can I do right now?
+
+- Go to our [Issues Page](https://github.com/dfmcmurray/la-homeless-data/issues) and see if there are any issues you feel comfortable tackling.
