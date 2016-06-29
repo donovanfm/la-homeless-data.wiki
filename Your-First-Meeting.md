@@ -19,4 +19,14 @@ This is the Homelessness Data Analysis & Policy project at Hack for LA. We will 
 Information about the group and group meeting notes are on [Google Docs](https://docs.google.com/document/d/1sVajIuu_7eqCXc3GZQrS2z6XBxUSr8yXOUyE87pm230/). We normally meet as part of the [Hack for LA civic hack nights](http://www.hackforla.org/civic-hack-nights").
 
 ### What are we hoping to accomplish?
-Our goal is to address the homelessness problem in Los Angeles by educating the public about homelessness providing text articles, data visualization & infographics. We hope to eventually affect change and influence government policy to help the homeless population and address the underlying causes. 
+Our goal is to address the homelessness problem in Los Angeles by educating the public about homelessness providing text articles, data visualization & infographics. We hope to eventually affect change and influence government policy to help the homeless population and address the underlying causes.
+
+### What does that look like?
+Well, it's early days yet. But in general, we're hoping to create a series of blog posts talking about homeless in LA through the lens of data analysis. For you, that means:
+
+1. Pick a [data set](https://github.com/dfmcmurray/la-homeless-data/blob/gh-pages/data.md) on LA's homeless
+2. Analyze that data using the tools of your choice.
+3. Put together a visualization or analysis
+4. Post that analysis in the form of a new post.
+
+For the technical bits, read [How To Contribute](https://github.com/dfmcmurray/la-homeless-data/blob/gh-pages/How_To_Contribute.md).
