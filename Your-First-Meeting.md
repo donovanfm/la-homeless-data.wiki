@@ -37,12 +37,13 @@ For the technical bits, read [How To Contribute](https://github.com/dfmcmurray/l
 For now, we meet Tuesday Nights 6pm - 9pm at L.A. Kretz Innovation Center.
 
 - **6:00pm**: Arrive
+  - Review minutes from last meeting.
 - **6:30pm**: LA Civic Hack Night Orientation
   - Introductions
   - Project Pitches
 - **7:00pm**: Project Breakout Time
   - Direct first-timers to Getting Started Guide
   - Pick an open issue for the day
-  - Get to work
+- **7:05pm**: Project Work Time
 - **8:45pm**: Record Next Steps
 - **8:50pm**: Reconvene Larger Group
