@@ -10,18 +10,15 @@ Information about the group and group meeting notes are on [Google Docs](https:/
 ### What are we hoping to accomplish?
 Our goal is to address the homelessness problem in Los Angeles by educating the public about homelessness providing text articles, data visualization & infographics. We hope to eventually affect change and influence government policy to help the homeless population and address the underlying causes. 
 
-### How you can help. 
+### Getting Started
 
-To start off you will need to have a Github account and to join. 
+1. Read this document.
+2. Join the [HackForLA Slack Channel](http://hackforla.org/slack)
+ - Info on [how to join a slack channel](https://get.slack.help/hc/en-us/articles/212675257-Joining-a-Slack-team ).
+3. Join our sub-channel [#homeless-data-policy](https://hackforla.slack.com/messages/homeless-data-policy/) to stay up-to-date.
+4. Go to our [Issues Page](https://github.com/dfmcmurray/la-homeless-data/issues) and see if there are any issues you feel comfortable tackling.
+
+If you want to contribute, you will need to have a Github account and to join. 
 Our [GitHub Repo](https://github.com/dfmcmurray/la-homeless-data) contains the ongoing project information: 
   
 <Point to Github tutorial and how to request membership>
-
-Here is information on how to join a slack channel: https://get.slack.help/hc/en-us/articles/212675257-Joining-a-Slack-team 
-
-The specific Slack channel. 
-           https://hackforla.slack.com/messages/homeless-data-policy/ 
-
-### What can I do right now?
-
-- Go to our [Issues Page](https://github.com/dfmcmurray/la-homeless-data/issues) and see if there are any issues you feel comfortable tackling.
