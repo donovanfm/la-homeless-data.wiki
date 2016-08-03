@@ -1,5 +1,5 @@
 
 ## Data Analysis
 
-* [Tableau](https://www.tableau.com/products/trial): A desktop tool for data analysis.
+* [Tableau Public](https://public.tableau.com/s/): A desktop tool for data analysis.
 * [Jupyter](http://jupyter.org/): A python notebook.
